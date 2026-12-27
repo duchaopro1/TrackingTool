@@ -1,0 +1,6 @@
+# Dữ liệu cá nhân, không đưa lên git
+du-lieu.json
+so-tay-*.json
+thu-chi-*.csv
+*.crswap
+*.zip
