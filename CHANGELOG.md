@@ -2,8 +2,9 @@
 
 `index.html` luôn là bản đang dùng. Bản cũ nằm trong `versions/`.
 
-## Ver 2.5 (27/12/2026)
-- Thêm bé cừu đi lại trên trang, tự đổi tư thế, bấm để trò chuyện, kéo để bế đi, nhảy mừng khi tick xong việc. Tắt được trong Cài đặt.
+## Ver 2.6 (27/12/2026)
+- Gỡ bé cừu đã thêm ở Ver 2.5.
+- Két mật khẩu hiện logo Facebook, Instagram, Threads, Gmail, iCloud; có nút chọn nhanh khi thêm tài khoản.
 
 ## Ver 2.4 (27/12/2026)
 - Ô thêm việc có "Từ ngày" và "Đến ngày" (bỏ trống được), thay cho các nút 1, 3, 6 tháng và 1 năm.
