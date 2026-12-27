@@ -2,6 +2,10 @@
 
 `index.html` luôn là bản đang dùng. Bản cũ nằm trong `versions/`.
 
+## Ver 2.4 (27/12/2026)
+- Ô thêm việc có "Từ ngày" và "Đến ngày" (bỏ trống được), thay cho các nút 1, 3, 6 tháng và 1 năm.
+- Lịch công việc có nút "Tô màu theo việc" để bật tắt. Mỗi việc một màu, đổi được trong phần sửa việc.
+
 ## Ver 2.3 (27/12/2026)
 - Lịch hiện cả công việc trong ngày, không chỉ deadline. Bấm vào ngày để xem và tick.
 - Việc lặp lại chọn được ngày kết thúc, có nút nhanh 1, 3, 6 tháng và 1 năm.
