@@ -2,6 +2,10 @@
 
 `index.html` luôn là bản đang dùng. Bản cũ nằm trong `versions/`.
 
+## Ver 2.1 (27/12/2026)
+- Lần đầu mở trang, app hỏi tên để chào và đặt tên tab "Sổ tay của ...".
+- Lời nhắc chọn thư mục không còn ghi tên thư mục riêng.
+
 ## Ver 2.0 (27/12/2026)
 - Di chuột hoặc Tab vào sidebar thì hiện tên trang.
 - Tổng quan: To do list (Ngày/Tháng) là mục chính, kèm lịch tháng ghi deadline.
