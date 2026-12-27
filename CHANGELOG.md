@@ -2,6 +2,10 @@
 
 `index.html` luôn là bản đang dùng. Bản cũ nằm trong `versions/`.
 
+## Ver 2.3 (27/12/2026)
+- Lịch hiện cả công việc trong ngày, không chỉ deadline. Bấm vào ngày để xem và tick.
+- Việc lặp lại chọn được ngày kết thúc, có nút nhanh 1, 3, 6 tháng và 1 năm.
+
 ## Ver 2.2 (27/12/2026)
 - Việc theo ngày lặp được vào các thứ tự chọn trong tuần, ví dụ T2 và T4.
 
