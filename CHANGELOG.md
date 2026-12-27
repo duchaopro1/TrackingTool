@@ -2,6 +2,9 @@
 
 `index.html` luôn là bản đang dùng. Bản cũ nằm trong `versions/`.
 
+## Ver 2.2 (27/12/2026)
+- Việc theo ngày lặp được vào các thứ tự chọn trong tuần, ví dụ T2 và T4.
+
 ## Ver 2.1 (27/12/2026)
 - Lần đầu mở trang, app hỏi tên để chào và đặt tên tab "Sổ tay của ...".
 - Lời nhắc chọn thư mục không còn ghi tên thư mục riêng.
