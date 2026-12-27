@@ -2,6 +2,9 @@
 
 `index.html` luôn là bản đang dùng. Bản cũ nằm trong `versions/`.
 
+## Ver 2.5 (27/12/2026)
+- Thêm bé cừu đi lại trên trang, tự đổi tư thế, bấm để trò chuyện, kéo để bế đi, nhảy mừng khi tick xong việc. Tắt được trong Cài đặt.
+
 ## Ver 2.4 (27/12/2026)
 - Ô thêm việc có "Từ ngày" và "Đến ngày" (bỏ trống được), thay cho các nút 1, 3, 6 tháng và 1 năm.
 - Lịch công việc có nút "Tô màu theo việc" để bật tắt. Mỗi việc một màu, đổi được trong phần sửa việc.
